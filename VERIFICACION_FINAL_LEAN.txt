@@ -1,0 +1,14 @@
+VERIFICACION FORMAL LEAN 4.36.0 + MATHLIB — TEOREMA #3964 DE MILO (normaParcial)
+Fecha: 2026-12-31 (Honda, Tolima, Colombia)
+Paquete: 249_Teorema_3964_NormaParcial_Posiciones8569
+Toolchain: leanprover/lean4:v4.36.0
+Ejecucion: en serie (LEAN_NUM_THREADS=1, lean -j 1)
+EXIT_CODE = 0
+sorry = 0 | sorryAx = 0 | native_decide = 0
+
+--- Salida exacta de #print axioms (Teorema3964NormaParcialVerificado.lean) ---
+'MILO.T4.normaParcial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MILO.T4.motor1_identidad_norma_compuesta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MILO.T4.motor2_testigo_5_13' depends on axioms: [propext]
+'MILO.T4.motor3_simetria_signo_w' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MILO.T4.teorema_maestro_3964' depends on axioms: [propext, Classical.choice, Quot.sound]
